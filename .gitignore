@@ -1,0 +1,25 @@
+# Compiled binaries
+/cnbc-dl
+/cnbc-dl-*
+
+# Downloaded courses (cnbc-dl drops one dir per course slug + an artifacts cache)
+/*/artifacts.json
+/algo-*/
+/aws-devops-*/
+/ds*/
+/git-for-production-teams/
+/linux-cloud-way/
+/node-js-from-scratch/
+/terraform/
+
+# goreleaser output
+/dist/
+
+# Browser profile if anyone runs cnbc-dl from inside the repo
+/browser-profile/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
