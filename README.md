@@ -1,6 +1,10 @@
 # cnbc-dl
 
-> [!WARNING]
+<p align="center">
+  <img src="docs/copyright-banner.svg" alt="Caution — educational use only. cloudnativebasecamp.com forbids downloading platform content." width="100%"/>
+</p>
+
+> [!CAUTION]
 > **For personal learning use only.** cloudnativebasecamp.com explicitly forbids downloading or sharing platform content. The platform's official statement:
 >
 > > المحتوى محمي بقوانين حماية الملكية الفكرية واى تحميل او مشاركة للمحتوى تعتبر سرقة بموجب القانون
