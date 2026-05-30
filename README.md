@@ -1,5 +1,14 @@
 # cnbc-dl
 
+> [!WARNING]
+> **For personal learning use only.** cloudnativebasecamp.com explicitly forbids downloading or sharing platform content. The platform's official statement:
+>
+> > المحتوى محمي بقوانين حماية الملكية الفكرية واى تحميل او مشاركة للمحتوى تعتبر سرقة بموجب القانون
+> >
+> > *(Content is protected by intellectual property laws; any download or sharing of the content is considered theft under the law.)*
+>
+> Any download made with this tool violates the platform's copyright. This project is published purely as an educational exercise in CDP automation, Turnstile handling, and Go CLI design. Do **not** redistribute downloaded material. You are solely responsible for how you use this code.
+
 A macOS CLI that downloads full courses from [cloudnativebasecamp.com](https://cloudnativebasecamp.com) — videos, PDF slides, code snippets, and external resource links — by driving a chromium-based browser via Chrome DevTools Protocol. Run it, pick courses from a TUI, hit Enter.
 
 ## Install
